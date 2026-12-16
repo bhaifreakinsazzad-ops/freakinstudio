@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Freakin' Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Noto+Sans+Bengali:wght@400;600;800&display=swap" rel="stylesheet">
+<meta name="description" content="Freakin' Studio — human-led, AI-assisted creative production. Brand identity ৳2,950, monthly social content ৳3,450/মাস, ad creative variations ৳1,190. WhatsApp-এ BRAND / CONTENT / ADCREATIVE লিখুন।">
+<meta property="og:title" content="Freakin' Studio — Design | Content | Production">
+<meta property="og:description" content="DESIGN. CREATE. PRODUCE. GROW. Brand identity, monthly content, ad creative — পরিষ্কার দামে।">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://freakinstudio.space/hero.svg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css"></head><body><div id="preloader"><div class="pl-brand">Freakin' <span>Studio</span></div><div class="pl-bar"><i></i></div></div><canvas id="particles"></canvas><div id="cursorGlow"></div><div class="wrap">
+<nav><a class="brand" href="index.html">Freakin' <span>Studio</span></a>
+<div class="links"><a href="index.html" class="">Home</a><a href="services.html" class="">Services</a><a href="work.html" class="">Work</a><a href="about.html" class="">About</a><a href="contact.html" class="active">Contact</a><a class="cta" href="https://wa.me/8801778307704?text=BRAND">WhatsApp</a></div></nav>
+
+<div class="eyebrow">CONTACT</div>
+<h1>WhatsApp-এই শুরু — <em>একটা keyword লিখুন</em></h1>
+<p class="sub">Founder নিজে reply দেন। কোন offer লাগবে সেই keyword-টা পাঠালেই brief শুরু।</p>
+<div class="cards">
+<div class="card"><h2>BRAND</h2><p>Logo ও brand identity — ৳2,950</p>
+<a class="btn" href="https://wa.me/8801778307704?text=BRAND">BRAND পাঠান</a></div>
+<div class="card"><h2>CONTENT</h2><p>Monthly social design — ৳3,450/মাস থেকে</p>
+<a class="btn" href="https://wa.me/8801778307704?text=CONTENT">CONTENT পাঠান</a></div>
+<div class="card"><h2>ADCREATIVE</h2><p>Ad creative variations — ৳1,190 থেকে</p>
+<a class="btn" href="https://wa.me/8801778307704?text=ADCREATIVE">ADCREATIVE পাঠান</a></div>
+</div>
+<form id="briefForm">
+<label>আপনার নাম / ব্যবসার নাম<input required id="fName" placeholder="যেমন: Rahim Store"></label>
+<label>কোন offer?<select id="fOffer"><option>BRAND</option><option>CONTENT</option><option>ADCREATIVE</option></select></label>
+<label>কী লাগবে, সংক্ষেপে<textarea id="fMsg" rows="4" placeholder="ব্যবসার ধরন, কী design লাগবে, কবে নাগাদ লাগবে"></textarea></label>
+<button class="btn" type="submit">WhatsApp-এ পাঠান</button>
+</form>
+<p class="sub">Email: <a href="mailto:bhaifreakinstudio@gmail.com" style="color:var(--gold)">bhaifreakinstudio@gmail.com</a></p>
+<script>
+document.getElementById('briefForm').addEventListener('submit',function(e){
+e.preventDefault();
+var text=document.getElementById('fOffer').value+'\nনাম/ব্যবসা: '+document.getElementById('fName').value+'\nপ্রয়োজন: '+document.getElementById('fMsg').value;
+window.open('https://wa.me/8801778307704?text='+encodeURIComponent(text),'_blank');
+});
+</script>
+
+<footer><div class="big">Freakin' Studio</div>
+<div><a href="mailto:bhaifreakinstudio@gmail.com">bhaifreakinstudio@gmail.com</a> · WhatsApp +880 1778-307704</div>
+<div style="margin-top:6px;font-size:.82rem">Founding price — reviewed after first 5 clients. Posting/media buying: Hoooplaaa · Website build: NotRealEngine · Automation: Hamoodi</div>
+</footer></div><button id="toTop" aria-label="Back to top">↑</button><a class="float-wa" href="https://wa.me/8801778307704?text=BRAND">WhatsApp করুন</a><script src="site.js"></script></body></html>
